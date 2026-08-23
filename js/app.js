@@ -147,7 +147,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     const navGlobalBtn = document.getElementById("global-nav-btn");
     if (navGlobalBtn) {
-      navGlobalBtn.href = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(mapQuery)}`;
+      const navCoord = data.acara.ngunduh_mantu.map_coordinate || mapQuery;
+      navGlobalBtn.href = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(navCoord)}`;
     }
     const globalMapAlamat = document.getElementById("global-map-alamat");
     if (globalMapAlamat) {

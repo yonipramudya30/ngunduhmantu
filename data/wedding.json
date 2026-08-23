@@ -21,10 +21,10 @@
     "ngunduh_mantu": {
       "hari": "Minggu",
       "tanggal": "6 September 2026",
-      "jam": "10.00 - Selesai",
+      "jam": "11.00 - 17.00",
       "tempat": "Jl Musyawarah, Komplek Bonjer No 178",
       "alamat": "Jl Musyawarah, Komplek Bonjer No 178 Sawah Lama, Kec. Ciputat, Kota Tangerang Selatan, Banten 15413",
-      "map_link": "https://google.com/maps?q=-6.30425500869751,106.73664093017578&z=17&hl=en",
+      "map_link": "https://www.google.com/maps/place/-6.30425500869751,106.73664093017578/@-6.30425500869751,106.73664093017578,17z",
       "map_coordinate": "-6.30425500869751, 106.73664093017578"
     }
   },
@@ -62,16 +62,16 @@
   "amplop": {
     "bank": [
       {
-        "nama_bank": "BCA",
-        "no_rekening": "4740592471",
-        "atas_nama": "Fira Alfiana Suhadi",
-        "logo_type": "bca"
+        "nama_bank": "BRI",
+        "no_rekening": "099401034742536",
+        "atas_nama": "SUPAMIYANTO",
+        "logo_type": "bri"
       },
       {
-        "nama_bank": "Mandiri",
-        "no_rekening": "1220012677970",
-        "atas_nama": "Fira Alfiana Suhadi",
-        "logo_type": "mandiri"
+        "nama_bank": "Bank Artha Graha Internasional",
+        "no_rekening": "0283203816",
+        "atas_nama": "SUPAMIYANTO",
+        "logo_type": "artha_graha"
       }
     ]
   },
